@@ -1,0 +1,27 @@
+import pandas as pd
+import mysql.connector
+
+# 1. Connect to your database
+connection = mysql.connector.connect(
+    host="localhost",
+    user="root",
+    password="Puchib763@",
+    port=3307,
+    database="traffic_crashes",
+)
+
+# 2. SQL Query to find the top 5 most dangerous combinations
+danger_query = """
+SELECT 
+    weather_conditions, 
+    road_conditions, 
+    COUNT(*) AS total_crashes
+FROM 
+    traffic_crashes
+GROUP BY 
+    weather_conditions, 
+    road_conditions
+ORDER BY 
+    total_crashes DESC
+LIMIT 5;
+"""

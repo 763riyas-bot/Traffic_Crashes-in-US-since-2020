@@ -1,0 +1,6 @@
+weather_condition,crash_type,total_crashes
+Clear,Side-impact,3
+Foggy,Rollover,3
+Rainy,Rear-end,3
+Snowy,Head-on,3
+Stormy,Rear-end,3
